@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Forever ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Password Screen -->
+  <div id="password-screen" class="screen">
+    <div class="password-card">
+      <div class="heart">♡</div>
+      <p class="small-heading">A LITTLE SURPRISE FOR YOU</p>
+      <h1>Our Forever</h1>
+      <p>Some stories are meant to be unlocked...</p>
+
+      <input type="password" id="password"
+        placeholder="Enter our special date">
+
+      <button onclick="unlockWebsite()">Unlock My Heart ♡</button>
+      <p id="password-error"></p>
+    </div>
+  </div>
+
+  <!-- Main Website -->
+  <div id="main-content" class="hidden">
+    
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="small-heading">TO MY FAVOURITE PERSON</p>
+      <h1>You Are My Forever</h1>
+      <p>
+        Some people enter our lives and quietly become
+        our favourite part of every day.
+      </p>
+      <button onclick="scrollToSection('chapters')">
+        Begin Our Story ↓
+      </button>
+    </section>
+
+    <!-- Chapters -->
+    <section id="chapters" class="section">
+      <p class="small-heading">OUR LITTLE UNIVERSE</p>
+      <h2>Every Moment Written With You</h2>
+      <p class="intro">Eight little chapters of our story ♡</p>
+
+      <div class="chapter-grid">
+        <div class="chapter"><span>01</span><h3>The Beginning</h3><p>Somewhere, our story began.</p></div>
+        <div class="chapter"><span>02</span><h3>Little Conversations</h3><p>Ordinary chats, extraordinary feelings.</p></div>
+        <div class="chapter"><span>03</span><h3>My Favourite Person</h3><p>You became my favourite notification.</p></div>
+        <div class="chapter"><span>04</span><h3>Little Smiles</h3><p>You make even simple days special.</p></div>
+        <div class="chapter"><span>05</span><h3>Distance & Dreams</h3><p>Even miles cannot change a feeling.</p></div>
+        <div class="chapter"><span>06</span><h3>Our Little World</h3><p>A world made of you and me.</p></div>
+        <div class="chapter"><span>07</span><h3>Unspoken Promises</h3><p>Choosing patience, care and respect.</p></div>
+        <div class="chapter"><span>08</span><h3>To Be Continued...</h3><p>The best chapters are still ahead.</p></div>
+      </div>
+    </section>
+
+    <!-- Gifts -->
+    <section class="section gifts">
+      <p class="small-heading">A LITTLE SOMETHING FOR YOU</p>
+      <h2>Our Enchanted Gift Box</h2>
+       <p class="intro">
+  I've hidden a little piece of my heart in each box.
+  Tap all five gifts to discover them! ♡
+</p>
+
+<p class="gift-hint">
+   Gentleman! Don't leave any gift unopened. 😉
+  Each one has something special for you! 💗
+</p>
+
+      
+<div class="gift-grid">
+
+  <button onclick="openGift(0)">
+    🎀<span>A little note</span>
+  </button>
+
+  <button onclick="openGift(1)">
+    💌<span>A little confession</span>
+  </button>
+
+  <button onclick="openGift(2)">
+    🌙<span>A promise</span>
+  </button>
+
+  <button onclick="openGift(3)">
+    ✨<span>A wish</span>
+  </button>
+
+  <button onclick="openGift(4)">
+    🥺<span>A little shikayat</span>
+  </button>
+
+</div>
+
+      <p id="gift-message"></p>
+    </section>
+
+    <!-- Final Question -->
+    <section class="final-section">
+      <div class="final-card">
+        <p class="small-heading">ONE LITTLE QUESTION</p>
+        <div class="heart">♡</div>
+        <h2>Will You be mine Forever?</h2>
+        <p>Not just today, but in all the chapters yet to come...</p>
+
+        <div class="answer-buttons">
+          <button class="yes-button" onclick="sayYes()">YES ♡</button>
+          <button id="no-button" class="no-button" onclick="moveNo()">NO</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- Yes Screen -->
+    <section id="yes-screen" class="yes-screen hidden">
+
+      <div class="heart">♥</div>
+
+      <p class="small-heading">I KNEW IT!</p>
+
+      <h1>Hehe! I Knew It! 💗</h1>
+
+      <h2>I knew you'd choose YES! 😉</h2>
+
+      <p>
+        Come on, Gentleman!
+        Did you really think I'd let you say NO?
+        Your Hoor-e-Pareshan knows you too well! 🥹
+      </p>
+
+      <h3>Now, you owe me the biggest hug ever! 🤍</h3>
+
+      <p>
+        Forever yours,<br>
+        Hoor-e-Pareshan ♡
+      </p>
+
+    </section>
+
+    <footer>Made with endless love ♡</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
